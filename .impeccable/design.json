@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T11:59:21.732Z",
+  "title": "Design System: Tenkaichi",
+  "extensions": {
+    "colorMeta": {
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel piedra",
+        "canonical": "#F2F0E9",
+        "tonalRamp": [
+          "#2A271D",
+          "#574F33",
+          "#7D724A",
+          "#A29462",
+          "#B9AE88",
+          "#D0C8AF",
+          "#E6E3D5",
+          "#F3F3F1"
+        ]
+      },
+      "papel-alto": {
+        "role": "neutral",
+        "displayName": "Papel alto",
+        "canonical": "#F8F6EF",
+        "tonalRamp": [
+          "#2D291A",
+          "#60542A",
+          "#8A793D",
+          "#B39D51",
+          "#C6B57C",
+          "#D8CDA6",
+          "#EBE5D1",
+          "#F3F3F1"
+        ]
+      },
+      "papel-hondo": {
+        "role": "neutral",
+        "displayName": "Papel hondo",
+        "canonical": "#E9E5DA",
+        "tonalRamp": [
+          "#2A271D",
+          "#564D33",
+          "#7D6F4A",
+          "#A29162",
+          "#B9AC89",
+          "#CFC7AF",
+          "#E6E2D5",
+          "#F3F3F1"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta sumi",
+        "canonical": "#17181A",
+        "tonalRamp": [
+          "#222325",
+          "#414349",
+          "#5D616A",
+          "#7A808A",
+          "#9B9FA6",
+          "#BBBEC3",
+          "#DCDDE0",
+          "#F2F2F2"
+        ]
+      },
+      "tinta-suave": {
+        "role": "neutral",
+        "displayName": "Tinta suave",
+        "canonical": "#46433C",
+        "tonalRamp": [
+          "#262422",
+          "#4A4740",
+          "#6B675C",
+          "#8C8678",
+          "#A8A499",
+          "#C4C1BA",
+          "#E0DFDB",
+          "#F2F2F2"
+        ]
+      },
+      "gris": {
+        "role": "neutral",
+        "displayName": "Gris de oficina",
+        "canonical": "#6E6A61",
+        "tonalRamp": [
+          "#252422",
+          "#494741",
+          "#6A665D",
+          "#8A857A",
+          "#A7A39B",
+          "#C3C1BB",
+          "#E0DFDC",
+          "#F2F2F2"
+        ]
+      },
+      "regla": {
+        "role": "neutral",
+        "displayName": "Regla de papel",
+        "canonical": "#D2CDC1",
+        "tonalRamp": [
+          "#282520",
+          "#50493A",
+          "#736A54",
+          "#968A6E",
+          "#B0A792",
+          "#C9C3B5",
+          "#E3E0D9",
+          "#F3F2F2"
+        ]
+      },
+      "bermellon": {
+        "role": "primary",
+        "displayName": "Bermellón de sello",
+        "canonical": "#A83A2E",
+        "tonalRamp": [
+          "#321815",
+          "#6C251E",
+          "#9C362B",
+          "#C9493B",
+          "#D6756B",
+          "#E4A29B",
+          "#F1CFCB",
+          "#F4F1F0"
+        ]
+      },
+      "bermellon-oscuro": {
+        "role": "primary",
+        "displayName": "Bermellón profundo",
+        "canonical": "#8B2C22",
+        "tonalRamp": [
+          "#331715",
+          "#6F231B",
+          "#A03327",
+          "#CE4536",
+          "#DA7267",
+          "#E6A099",
+          "#F2CECA",
+          "#F4F1F0"
+        ]
+      },
+      "bermellon-tenue": {
+        "role": "primary",
+        "displayName": "Lavado bermellón",
+        "canonical": "#F3E4E0",
+        "tonalRamp": [
+          "#2F1D19",
+          "#633326",
+          "#8F4A38",
+          "#B9624B",
+          "#CA8977",
+          "#DBAFA3",
+          "#ECD5CF",
+          "#F4F1F1"
+        ]
+      },
+      "cinta-blanca": {
+        "role": "secondary",
+        "displayName": "Cinta blanca",
+        "canonical": "#E8E4D8",
+        "tonalRamp": [
+          "#2A271D",
+          "#574E33",
+          "#7D704A",
+          "#A29262",
+          "#B9AD88",
+          "#D0C7AF",
+          "#E6E2D5",
+          "#F3F3F1"
+        ]
+      },
+      "cinta-naranja": {
+        "role": "secondary",
+        "displayName": "Cinta naranja",
+        "canonical": "#C4763A",
+        "tonalRamp": [
+          "#312216",
+          "#6A401F",
+          "#995C2D",
+          "#C6793E",
+          "#D49A6D",
+          "#E2BB9D",
+          "#F0DCCC",
+          "#F4F2F1"
+        ]
+      },
+      "cinta-azul": {
+        "role": "secondary",
+        "displayName": "Cinta azul",
+        "canonical": "#2F5D8A",
+        "tonalRamp": [
+          "#172430",
+          "#234567",
+          "#336494",
+          "#4583C0",
+          "#72A1CF",
+          "#A0C0DF",
+          "#CEDEEE",
+          "#F1F2F4"
+        ]
+      },
+      "cinta-negra": {
+        "role": "secondary",
+        "displayName": "Cinta negra",
+        "canonical": "#1B1B1B",
+        "tonalRamp": [
+          "#242424",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#A1A1A1",
+          "#BFBFBF",
+          "#DEDEDE",
+          "#F2F2F2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Mincho de cartel",
+        "purpose": "Títulos de página y nombres de peleadores."
+      },
+      "body": {
+        "displayName": "Gótica de oficina",
+        "purpose": "Interfaz, tablas, formularios y texto corrido."
+      },
+      "label": {
+        "displayName": "Etiqueta de acta",
+        "purpose": "Campos, cabeceras de tabla y metadatos en mayúsculas."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "estampar",
+        "value": "450ms cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "purpose": "Asienta el sello grande al mostrar un resultado cerrado."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "panel",
+        "value": "1040px"
+      },
+      {
+        "name": "compacto",
+        "value": "720px"
+      },
+      {
+        "name": "combate",
+        "value": "600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón primario",
+      "kind": "button",
+      "refersTo": "boton-primario",
+      "description": "Acción principal de una pantalla: registrar, guardar, inscribir.",
+      "html": "<button class=\"ds-btn\">Registrar resultado</button>",
+      "css": ".ds-btn{background:#17181A;color:#F8F6EF;border:1.5px solid #17181A;border-radius:2px;padding:9px 16px;min-height:42px;font-family:'Zen Kaku Gothic New',system-ui,sans-serif;font-size:13px;font-weight:500;cursor:pointer;transition:background 120ms ease}.ds-btn:hover{background:#46433C;border-color:#46433C}.ds-btn:focus-visible{outline:2px solid #A83A2E;outline-offset:3px}"
+    },
+    {
+      "name": "Botón de línea",
+      "kind": "button",
+      "refersTo": "boton-linea",
+      "description": "Acción secundaria junto a la principal.",
+      "html": "<button class=\"ds-btn-linea\">Ver duelo</button>",
+      "css": ".ds-btn-linea{background:transparent;color:#17181A;border:1.5px solid #17181A;border-radius:2px;padding:9px 16px;min-height:42px;font-family:'Zen Kaku Gothic New',system-ui,sans-serif;font-size:13px;font-weight:500;cursor:pointer;transition:background 120ms ease,color 120ms ease}.ds-btn-linea:hover{background:#17181A;color:#F8F6EF}.ds-btn-linea:focus-visible{outline:2px solid #A83A2E;outline-offset:3px}"
+    },
+    {
+      "name": "Campo de texto",
+      "kind": "input",
+      "refersTo": "campo",
+      "description": "Campo de formulario con etiqueta de acta y mensaje de error.",
+      "html": "<label class=\"ds-campo\"><span class=\"ds-campo__label\">Alias de combate</span><input class=\"ds-campo__input\" value=\"Kakarotto\"><span class=\"ds-campo__error\">Este campo es obligatorio.</span></label>",
+      "css": ".ds-campo{display:flex;flex-direction:column;gap:6px;font-family:'Zen Kaku Gothic New',system-ui,sans-serif}.ds-campo__label{font-size:10.5px;font-weight:700;letter-spacing:0.13em;text-transform:uppercase;color:#46433C}.ds-campo__input{min-height:44px;padding:9px 12px;border:1.5px solid #D2CDC1;border-radius:2px;background:#F8F6EF;color:#17181A;font-family:inherit;font-size:14.5px}.ds-campo__input:focus{outline:none;border-color:#17181A;box-shadow:0 0 0 3px rgba(168,58,46,0.18)}.ds-campo__error{color:#8B2C22;font-size:12px;font-weight:500}"
+    },
+    {
+      "name": "Sello de estado",
+      "kind": "custom",
+      "refersTo": "sello",
+      "description": "Estado del combate como palabra estampada; el color nunca va solo.",
+      "html": "<span class=\"ds-sello ds-sello--curso\">En curso</span> <span class=\"ds-sello\">Programado</span> <span class=\"ds-sello ds-sello--fin\">Finalizado</span>",
+      "css": ".ds-sello{display:inline-block;border:1.5px solid currentColor;border-radius:2px;padding:2px 8px;font-family:'Zen Kaku Gothic New',system-ui,sans-serif;font-size:9.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;line-height:1.5;transform:rotate(-1.5deg);color:#46433C}.ds-sello--curso{background:#A83A2E;border-color:#A83A2E;color:#F8F6EF}.ds-sello--fin{color:#17181A}"
+    },
+    {
+      "name": "Cinta de nivel",
+      "kind": "custom",
+      "refersTo": "sello",
+      "description": "Nivel de experiencia como cinta: color y palabra juntos.",
+      "html": "<span class=\"ds-cinta ds-cinta--azul\"><i></i>Avanzado</span>",
+      "css": ".ds-cinta{display:inline-flex;align-items:center;gap:8px;font-family:'Zen Kaku Gothic New',system-ui,sans-serif;font-size:12.5px;color:#46433C}.ds-cinta i{display:block;width:24px;height:6px;background:#2F5D8A;border:1px solid transparent}.ds-cinta--azul i{background:#2F5D8A}"
+    },
+    {
+      "name": "Placa de combate",
+      "kind": "custom",
+      "refersTo": "sello",
+      "description": "El próximo combate como certificado: dos nombres, un sello 対 y tres campos.",
+      "html": "<div class=\"ds-placa\"><div class=\"ds-placa__head\">PRÓXIMO COMBATE · N.º 05 · SEMIFINAL<span class=\"ds-sello ds-sello--curso\">En curso</span></div><div class=\"ds-placa__bout\"><div><small>UNIVERSO 7 · NAMEK</small><strong>Piccolo</strong><span>El Demonio · Avanzado</span></div><div class=\"ds-placa__vs\">対</div><div class=\"ds-placa__right\"><small>UNIVERSO 7 · TIERRA</small><strong>Androide 18</strong><span>La Gemela · Avanzado</span></div></div><div class=\"ds-placa__datos\"><div><small>FECHA</small><b>Viernes 11 de diciembre</b></div><div><small>HORA</small><b>17:30</b></div><div><small>ARENA</small><b>Pabellón central</b></div></div></div>",
+      "css": ".ds-placa{border:1.5px solid #17181A;background:#F8F6EF;font-family:'Zen Kaku Gothic New',system-ui,sans-serif;color:#17181A}.ds-placa__head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #D2CDC1;padding:9px 18px;font-size:10.5px;letter-spacing:0.18em;text-transform:uppercase;color:#6E6A61}.ds-placa__bout{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;padding:24px 26px}.ds-placa__bout small{display:block;font-size:11px;letter-spacing:0.13em;text-transform:uppercase;color:#6E6A61}.ds-placa__bout strong{display:block;font-family:'Shippori Mincho',serif;font-size:34px;font-weight:700;line-height:1.03;margin:4px 0}.ds-placa__bout span{font-size:12.5px;color:#6E6A61}.ds-placa__right{text-align:right}.ds-placa__vs{width:56px;height:56px;border:1.5px solid #A83A2E;color:#A83A2E;display:grid;place-items:center;font-family:'Shippori Kanji',serif;font-size:18px;transform:rotate(-4deg)}.ds-placa__datos{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #D2CDC1;margin:0 26px;padding:14px 0}.ds-placa__datos div+div{border-left:1px solid #D2CDC1;padding-left:16px}.ds-placa__datos small{display:block;font-size:9.5px;letter-spacing:0.17em;text-transform:uppercase;color:#6E6A61}.ds-placa__datos b{font-size:13.5px;font-weight:500;display:block;margin-top:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El certificado de grado",
+    "overview": "El torneo no se administra con un tablero de tarjetas: se asienta como un certificado de grado. Papel piedra, tinta sumi y un sello hanko para cada estado. La interfaz toma la densidad y la autoridad de una hoja oficial de la oficina del torneo, no la ligereza de una app de consumo. El resultado es ceremonial en la tipografía y estrictamente funcional en las tablas.\n\nLa tensión central es entre la ceremonia y la prisa: un nombre de peleador merece 40 px de Mincho, pero el estado de un combate tiene que leerse en un segundo, en una tabla densa y a plena luz del pabellón. Por eso el mundo entra sólo por cuatro vías —tipografía, paleta, densidad y el sello— y la navegación, las tablas y los formularios son los estándar de la web.\n\nNada simula materiales que la página no tiene: no hay biseles, relieves ni texturas falsas. El papel es plano, la tinta es tinta y el sello es un rectángulo girado con una palabra dentro.",
+    "keyCharacteristics": [
+      "Papel piedra continuo; el fondo no compite con los datos.",
+      "Bermellón reservado a la acción y al estado vivo.",
+      "Sellos cuadrados girados; ningún estado depende sólo del color.",
+      "Cintas de nivel como único uso decorativo del color.",
+      "Reglas de 1–1,5 px y cifras tabulares; cero sombras y cero vidrio."
+    ],
+    "rules": [
+      {
+        "name": "The Seal Rule",
+        "body": "Ningún estado se comunica sólo con color: es una palabra dentro de un sello cuadrado girado. Si se imprime en blanco y negro, sigue siendo legible.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Accent Rule",
+        "body": "El bermellón hace dos trabajos: acción y estado vivo. Todo lo demás es tinta o papel.",
+        "section": "colors"
+      },
+      {
+        "name": "The Name Rule",
+        "body": "Los nombres de peleadores van siempre en Shippori Mincho. La interfaz —botones, campos, tablas— nunca usa Mincho.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do mantener el papel visible: los datos viven sobre el fondo, no dentro de tarjetas.",
+      "Do usar un sello con texto para cada estado, incluido el color.",
+      "Do poner los nombres de peleadores en Shippori Mincho y la interfaz en Zen Kaku Gothic New.",
+      "Do alinear fechas, horas y duraciones con cifras tabulares.",
+      "Do repetir el ritmo de 34 px y las reglas de 1–1,5 px."
+    ],
+    "donts": [
+      "Don't introducir sombras, vidrio, degradados o biseles.",
+      "Don't comunicar un estado sólo con color.",
+      "Don't usar píldoras, radios mayores a 2 px ni bordes de un solo lado.",
+      "Don't agregar una etiqueta pequeña encima de un título; el título se sostiene solo.",
+      "Don't usar emojis o glifos como iconos: sólo el set SVG de trazo 1,6 px.",
+      "Don't convertir la placa del combate en una tarjeta repetible de dashboard."
+    ]
+  }
+}
